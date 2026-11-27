@@ -1,0 +1,17 @@
+[
+  "test_alertshandling.py::test_alert_handling[chromium]",
+  "test_alertshandling.py::test_confirm_cancel_handling[chromium]",
+  "test_alertshandling.py::test_confirm_handling[chromium]",
+  "test_alertshandling.py::test_prompt_handling[chromium]",
+  "test_automationdropdown.py::test_automation_dropdown[chromium-No]",
+  "test_automationdropdown.py::test_automation_dropdown[chromium-Undecided]",
+  "test_automationdropdown.py::test_automation_dropdown[chromium-Yes]",
+  "test_automationdropdown.py::test_dropdown_selection[chromium]",
+  "test_browserNavigation.py::test_login[chromium]",
+  "test_form_filling.py::test_complete_form[chromium]",
+  "test_iframes.py::test_iframes2[chromium]",
+  "test_iframes.py::test_iframes[chromium]",
+  "test_login.py::test_login[chromium]",
+  "test_login1.py::test_login[chromium]",
+  "test_login_orange_test.py::test_login[chromium]"
+]

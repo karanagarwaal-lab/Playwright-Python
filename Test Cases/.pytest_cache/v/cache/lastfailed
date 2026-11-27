@@ -1,0 +1,5 @@
+{
+  "test_login_orange_test.py::test_login[chromium]": true,
+  "test_login1.py::test_login[chromium]": true,
+  "test_iframes.py::test_iframes2[chromium]": true
+}

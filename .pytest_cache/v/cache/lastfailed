@@ -1,0 +1,8 @@
+{
+  "test_login.py::test_has_title[chromium]": true,
+  "test_login.py::test_example[chromium]": true,
+  "test_reset_password.py::test_login[chromium]": true,
+  "test_login_orangetest.py::test_login[chromium]": true,
+  "test_login_orange_test.py::test_login[chromium]": true,
+  "test_login.py::test_login[chromium]": true
+}

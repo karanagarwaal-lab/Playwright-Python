@@ -1,0 +1,10 @@
+[
+  "test_login.py::test_example[chromium]",
+  "test_login.py::test_get_started_link[chromium]",
+  "test_login.py::test_has_title[chromium]",
+  "test_login.py::test_login[chromium]",
+  "test_login1.py::test_login[chromium]",
+  "test_login_orange_test.py::test_login[chromium]",
+  "test_login_orangetest.py::test_login[chromium]",
+  "test_reset_password.py::test_login[chromium]"
+]
