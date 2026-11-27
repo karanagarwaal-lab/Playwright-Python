@@ -389,32 +389,6 @@ Subjects= {}
 # english = input("enter eng :")
 # Subjects.update({"eng": english})
 
-from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.common.keys import Keys
-import time
-
-driver = webdriver.Chrome()   # Make sure chromedriver is installed and in PATH
-
-# Step 2: Open Google
-driver.get("https://www.google.com")
-driver.maximize_window()
-
-
-# Step 3: Find the search box (WebElement)
-search_box = driver.find_element(By.NAME, "q")
-
-# Step 4: Enter search query
-search_box.send_keys("latest movies 2026")
-
-# Step 5: Submit the search
-search_box.send_keys(Keys.RETURN)
-
-# Step 6: Wait for results to load
-time.sleep(10)
-
-
-
 
 
 
