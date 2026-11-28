@@ -1,15 +1,10 @@
-
 from playwright.sync_api import Page, expect
-from pytest_playwright.pytest_playwright import page
+from pages import login_page
 
-def test_login(page: Page):
-
-    page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
-
-    page.get_by_placeholder("Username").fill("Admin")
-    page.get_by_placeholder("Password").fill("admin123")
-    page.locator("button[type='submit']").click()
-    page.wait_for_timeout(5000)
+def test_valid_login(page: Page):
+    login = login_page.LoginPage(page)
+    login.open()
+    login.login(username="Admin", password="admin123")
 
     expect(page).to_have_url("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
     page.wait_for_timeout(5000)

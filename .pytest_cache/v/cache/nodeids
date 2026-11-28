@@ -1,4 +1,9 @@
 [
+  "Test Cases/test_browserNavigation.py::test_login[chromium]",
+  "Test Cases/test_browserNavigation.py::test_login_source[chromium]",
+  "Test Cases/test_form_filling.py::test_complete_form[chromium]",
+  "Test Cases/test_login.py::test_valid_login[chromium]",
+  "Test Cases/test_login1.py::test_login[chromium]",
   "test_login.py::test_example[chromium]",
   "test_login.py::test_get_started_link[chromium]",
   "test_login.py::test_has_title[chromium]",

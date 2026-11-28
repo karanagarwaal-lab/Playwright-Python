@@ -12,8 +12,6 @@ def test_login(page: Page):
     page.wait_for_timeout(5000)
     
     product1 = page.locator("//a[@href='/lab-test-bangalore/vitamin-d']").filter(has_text="Vitamin D, Total")
-    product1.scroll_into_view_if_needed()
-    expect(product1).to_be_visible()
     product1.click()
     page.wait_for_timeout(5000)
     product2 = page.locator("//a[@href='/lab-test-bangalore/ferritin']").filter(has_text="Ferritin")

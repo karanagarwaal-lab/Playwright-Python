@@ -4,5 +4,7 @@
   "test_reset_password.py::test_login[chromium]": true,
   "test_login_orangetest.py::test_login[chromium]": true,
   "test_login_orange_test.py::test_login[chromium]": true,
-  "test_login.py::test_login[chromium]": true
+  "test_login.py::test_login[chromium]": true,
+  "Test Cases/test_browserNavigation.py::test_login[chromium]": true,
+  "Test Cases/test_form_filling.py::test_complete_form[chromium]": true
 }

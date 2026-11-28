@@ -1,14 +1,10 @@
-
 from playwright.sync_api import Page, expect
-from pytest_playwright.pytest_playwright import page
+from pages.login_page import loginPagedemo
 
 def test_login(page: Page):
-
-    page.goto("https://www.saucedemo.com/")
-  
-    page.locator("//input[@id='user-name']").fill("standard_user")
-    page.locator("//input[@id='password']").fill("secret_sauce")
-    page.locator("//input[@id='login-button']").click()
+    login=loginPagedemo(page)
+    login.navigate()
+    login.login_demo(username="standard_user", password="secret_sauce")
 
     expect(page).to_have_url("https://www.saucedemo.com/inventory.html")
 
@@ -27,7 +23,9 @@ def test_login(page: Page):
 
     page.wait_for_timeout(5000)
     page.locator("//button[@id='finish']").click()
-    expect(page.locator("//h2[@class='complete-header']")).to_have_text("THANK YOU FOR YOUR ORDER")
-    page.get_by_role("link", name="Back Home").click()
+    page.wait_for_timeout(3000)
+    expect(page).to_have_url("https://www.saucedemo.com/checkout-complete.html")
+    expect(page.locator(".complete-header")).to_have_text("Thank you for your order!")
+    page.locator("//button[@id='back-to-products']").click()
     page.wait_for_timeout(5000)
     #  python -m pytest test_login1.py --headed

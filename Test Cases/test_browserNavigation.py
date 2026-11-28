@@ -1,10 +1,11 @@
 from playwright.sync_api import Page, expect
-from pytest_playwright.pytest_playwright import page
+from pages.login_page import LoginPage
 
-def test_login(page: Page):
+def test_login_source(page: Page):
 
-    page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
-
+    login = LoginPage(page)
+    login.open()
+    
     page.locator("//p[@class='oxd-text oxd-text--p orangehrm-login-forgot-header']").click()
     page.go_back()
     page.go_forward()
