@@ -3,6 +3,7 @@
   "Test Cases/test_Login_Forms.py::test_fill_form_from_excel[chromium-Sam-sam@example.com-Please send more information]",
   "Test Cases/test_browserNavigation.py::test_login[chromium]",
   "Test Cases/test_browserNavigation.py::test_login_source[chromium]",
+  "Test Cases/test_browser_context.py::test_browser_context[chromium]",
   "Test Cases/test_download_file.py::test_download_file[chromium]",
   "Test Cases/test_form_filling.py::test_complete_form[chromium]",
   "Test Cases/test_getapi.py::test_get_api",
