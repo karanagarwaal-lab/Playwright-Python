@@ -39,5 +39,13 @@ class loginform:
        self.page = page
 
     def open_form(self):
-        self.page.goto("https://practice-automation.com/form-fields/")   
+        self.page.goto("https://practice-automation.com/form-fields/")  
+
+class login_pageorange:
+    def __init__(self, page: Page):
+        self.page = page
+
+    def open_orange(self):
+        self.page.goto("https://www.orangehealth.in")
+
 
