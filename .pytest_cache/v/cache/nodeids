@@ -1,4 +1,6 @@
 [
+  "Test Cases/test_Login_Forms.py::test_fill_form_from_excel[chromium-Alex-alex@example.com-Question about Playwright]",
+  "Test Cases/test_Login_Forms.py::test_fill_form_from_excel[chromium-Sam-sam@example.com-Please send more information]",
   "Test Cases/test_browserNavigation.py::test_login[chromium]",
   "Test Cases/test_browserNavigation.py::test_login_source[chromium]",
   "Test Cases/test_download_file.py::test_download_file[chromium]",
@@ -6,6 +8,8 @@
   "Test Cases/test_getapi.py::test_get_api",
   "Test Cases/test_login.py::test_valid_login[chromium]",
   "Test Cases/test_login1.py::test_login[chromium]",
+  "Test Cases/test_login_excel.py::test_login_from_excel[chromium-locked_out_user-secret_sauce-failure]",
+  "Test Cases/test_login_excel.py::test_login_from_excel[chromium-standard_user-secret_sauce-success]",
   "Test Cases/test_login_orange_test.py::test_login_orange[chromium]",
   "test_login.py::test_example[chromium]",
   "test_login.py::test_get_started_link[chromium]",
