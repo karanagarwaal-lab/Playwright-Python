@@ -19,7 +19,7 @@ def read_login_data():
     finally:
         workbook.close()
 
-
+    
 @pytest.mark.parametrize("username,password,expected", read_login_data())
 def test_login_from_excel(page: Page, username, password, expected):
     page.goto("https://www.saucedemo.com/")
