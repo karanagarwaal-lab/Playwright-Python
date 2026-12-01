@@ -12,6 +12,7 @@
   "Test Cases/test_login_excel.py::test_login_from_excel[chromium-locked_out_user-secret_sauce-failure]",
   "Test Cases/test_login_excel.py::test_login_from_excel[chromium-standard_user-secret_sauce-success]",
   "Test Cases/test_login_orange_test.py::test_login_orange[chromium]",
+  "Test Cases/test_rpa_challenge.py::test_rpa_challenge[chromium]",
   "test_login.py::test_example[chromium]",
   "test_login.py::test_get_started_link[chromium]",
   "test_login.py::test_has_title[chromium]",
