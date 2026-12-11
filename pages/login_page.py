@@ -1,23 +1,28 @@
 import re
-from unicodedata import name
+
 from playwright.sync_api import Page, expect
 
 class LoginPage:
-    
-    def __init__(self, page: Page):
+    def __init__(self, page):
         self.page = page
-        self.Username = page.get_by_role("textbox", name="Username")
-        self.Password = page.get_by_role("textbox", name="Password")
-        self.Login_button = page.get_by_role("button", name="Login")
+  
+    def open_url(self, base_url):   
+        self.page.goto(base_url)
+    
+    def login (self, username, password):
+        self.page.locator("input[name='username']").fill(username)
+        self.page.locator("input[name='password']").fill(password)
+        self.page.get_by_role("button", name="Login").click()
 
-    def open(self):
-        self.page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
+    def verify_successful_login(self):
+        expect(self.page).to_have_url(re.compile(r".*/dashboard(?:/.*)?"))
 
-    def login(self, username, password):
-        self.Username.fill(username)
-        self.Password.fill(password)
-        self.Login_button.click()
-        
+    def verify_invalid_login(self):
+        expect(
+            self.page.locator("div[role='alert']")
+        ).to_have_text("Invalid credentials")
+   
+
 class loginPagedemo:
     def __init__(self, page: Page):
         self.page = page

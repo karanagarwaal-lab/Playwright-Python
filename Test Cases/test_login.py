@@ -1,15 +1,18 @@
 from playwright.sync_api import Page, expect
+from pytest_playwright.pytest_playwright import page
 from pages import login_page
+from config import (BASE_URL, USERNAME, PASSWORD, INVALID_USERNAME, INVALID_PASSWORD)
 
-def test_valid_login(page: Page):
-    login = login_page.LoginPage(page)
-    login.open()
-    login.login(username="Admin", password="admin123")
+def test_valid_login(setup_login):
+        setup_login.login(USERNAME, PASSWORD)
+        setup_login.verify_successful_login()    
+def verify_successful_login(self):
+       expect(self.page).to_have_url("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
+   
+def test_invalid_login(setup_login):
+        setup_login.login(INVALID_USERNAME, INVALID_PASSWORD)
+        setup_login.verify_invalid_login()
 
-    expect(page).to_have_url("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
-    page.wait_for_timeout(5000)
-
-    page.get_by_role("link", name="Admin").click()
-
-    page.wait_for_timeout(10000)
-    #  python -m pytest test_login.py --headed
+def verify_invalid_login(self):
+          expect(self.page.locator("div[role='alert']")).to_have_text("Invalid credentials")
+          

@@ -2,9 +2,11 @@ from playwright.sync_api import Page, expect
 
 def test_rpa_challenge(page: Page):
     page.goto("https://rpachallenge.com/")
+    
     first_name_label = page.locator("//label[normalize-space()='First Name']")
     expect(first_name_label).to_have_text("First Name")
     page.locator("//label[normalize-space()='First Name']/following-sibling::input").fill("John")
+    
     last_name_label = page.locator("//label[normalize-space()='Last Name']")
     expect(last_name_label).to_have_text("Last Name")
     page.locator("//label[normalize-space()='Last Name']/following-sibling::input").fill("Doe")
@@ -32,4 +34,4 @@ def test_rpa_challenge(page: Page):
     page.wait_for_timeout(3000)
     page.locator("//input[@value='Submit']").click()
     page.wait_for_timeout(3000)
-    
+

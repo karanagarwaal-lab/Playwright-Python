@@ -30,3 +30,13 @@ print("Expected Result:", test["expected_result"])
 requirement = "User should be able to login with email and password"
 
 generate_test_cases(requirement)
+
+#  git init
+#  git status
+#  git add filename or git add . 
+#  git commit -m "first commit"
+#  git log
+#  git branch -M main
+#  git branch
+#  git remote add origin "github repo url"
+#  git push -u origin main 
